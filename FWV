@@ -1,0 +1,8 @@
+#!/bin/bash
+while true;do
+    clear
+    nft list chain ip filter INPUT
+    nft list chain ip filter FORWARD
+    nft list chain ip filter OUTPUT
+    sleep 1
+done
